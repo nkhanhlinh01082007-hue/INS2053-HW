@@ -4,3 +4,4 @@ session 05 -https://drive.google.com/file/d/1yoDlNoEts3RnvUVUpX9Eu88eFcKW-_54/vi
 session 06: https://drive.google.com/file/d/1lm_MmmJ7NnwFq_mfEe_3HXHvCFWZ8RJx/view?usp=sharing
 session 07: https://drive.google.com/file/d/1mPr3jLYmhAeSeelBQsfxWcRFSx6lr2jv/view?usp=sharing
 session 09: https://drive.google.com/file/d/1ebWbh2mlrC0YwjqCPg8lWjZD2PXASU5w/view?usp=sharing
+session 10: https://drive.google.com/file/d/1AB54d2ImpAFfsvGwitkSoiq1Oyw1JnbQ/view?usp=sharing
