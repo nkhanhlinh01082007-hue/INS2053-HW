@@ -1,67 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>CodeBreakers Club - Contact</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="images/favicon.png" type="image/png">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeBreakers Club - Contact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<header>
+  <header>
     <h1>CodeBreakers Club</h1>
-</header>
+  </header>
 
-<nav>
+  <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
     <a href="activities.html">Activities</a>
-    <a href="contact.html">Contact</a>
     <a href="media.html">Media</a>
-</nav>
+    <a href="contact.html">Contact</a>
+  </nav>
 
-<main>
+  <main>
 
     <section>
-        <h2>Contact Us</h2>
+      <h2>Contact Us</h2>
 
-        <p>
-            We'd love to hear from you. Feel free to contact us through
-            any of the channels below.
-        </p>
+      <p>
+        We'd love to hear from you. Use the contact form below to send us
+        questions, feedback, or membership inquiries.
+      </p>
     </section>
 
     <section>
-        <h2>Contact Channels</h2>
 
-        <ul>
-            <li>Email: codebreakersclub@gmail.com</li>
-            <li>Phone: 0123 456 789</li>
-            <li>Facebook: facebook.com/codebreakersclub</li>
-            <li>Instagram: @codebreakersclub</li>
-        </ul>
+      <form action="#" method="post">
+
+        <label for="fullname">Full Name:</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="Enter your full name"
+          required
+        >
+
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@email.com"
+          required
+        >
+
+        <label for="phone">Phone Number:</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="0123456789"
+        >
+
+        <label for="subject">Subject:</label>
+        <select id="subject" name="subject">
+
+          <option value="">
+            -- Select a Topic --
+          </option>
+
+          <option value="membership">
+            Membership Inquiry
+          </option>
+
+          <option value="event">
+            Event Information
+          </option>
+
+          <option value="feedback">
+            Feedback
+          </option>
+
+          <option value="other">
+            Other
+          </option>
+
+        </select>
+
+        <label for="meetingdate">Preferred Meeting Date:</label>
+        <input
+          type="date"
+          id="meetingdate"
+          name="meetingdate"
+        >
+
+        <p>Member Type:</p>
+
+        <label>
+          <input
+            type="radio"
+            name="membertype"
+            value="student"
+          >
+          Student
+        </label>
+
+        <label>
+          <input
+            type="radio"
+            name="membertype"
+            value="guest"
+          >
+          Guest
+        </label>
+
+        <label for="message">Message:</label>
+
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          maxlength="500"
+          required
+        ></textarea>
+
+        <label>
+          <input
+            type="checkbox"
+            name="newsletter"
+          >
+          Subscribe to our newsletter
+        </label>
+
+        <br><br>
+
+        <button type="submit">
+          Send Message
+        </button>
+
+        <button type="reset">
+          Clear Form
+        </button>
+
+      </form>
+
     </section>
 
-    <section>
-        <h2>Meeting Location</h2>
+  </main>
 
-        <p>
-            Room 305, Student Center Building,
-            ABC University, Hanoi, Vietnam.
-        </p>
-
-        <img src="https://picsum.photos/450/250?random=3" alt="Meeting Place">
-    </section>
-
-</main>
-
-<footer>
+  <footer>
     <p>&copy; 2026 CodeBreakers Club. All Rights Reserved.</p>
-</footer>
+  </footer>
 
 </body>
 </html>
