@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+h1,
+h2,
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 1px;
+}
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+p {
+    max-width: 800px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+li {
+    margin-bottom: 8px;
+}
+ul {
+    padding-left: 25px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+header {
+    background: #c62828;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+nav {
+    background: #ffffff;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c62828;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #c62828;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #c62828;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.active {
+    background: #c62828;
+    color: white;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #c62828;
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #c62828;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #d6eaf8;
+}
+
+caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+section{
+    margin: 40px 0;
+}
+
+video{
+    display:block;
+    margin:20px auto;
+    max-width:100%;
+}
+
+audio{
+    display:block;
+    margin:20px auto;
+}
+
+img{
+    display:block;
+    max-width:100%;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+h2{
+    text-align:center;
+}
+img{
+    display:block;
+    max-width:100%;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+video{
+    display:block;
+    margin:20px auto;
+    max-width:100%;
+}
